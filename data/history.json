@@ -1970,6 +1970,33 @@
       "lateness_minutes": 8,
       "cancelled": false,
       "no_data": false
+    },
+    {
+      "date": "2026-12-05",
+      "leg": "bri_wnm",
+      "scheduled": "17:52",
+      "actual": null,
+      "lateness_minutes": null,
+      "cancelled": false,
+      "no_data": true
+    },
+    {
+      "date": "2026-12-05",
+      "leg": "bth_bri",
+      "scheduled": "17:22",
+      "actual": null,
+      "lateness_minutes": null,
+      "cancelled": false,
+      "no_data": true
+    },
+    {
+      "date": "2026-12-05",
+      "leg": "wnm_bth",
+      "scheduled": "07:57",
+      "actual": null,
+      "lateness_minutes": null,
+      "cancelled": false,
+      "no_data": true
     }
   ]
 }
